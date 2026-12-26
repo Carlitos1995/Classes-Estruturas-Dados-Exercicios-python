@@ -1,0 +1,6 @@
+<soma > - ><id> =<n> +<n>
+aaaaaaaaaa
+bbbbbbb
+cccc
+dd
+e

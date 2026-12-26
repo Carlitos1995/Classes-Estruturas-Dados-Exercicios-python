@@ -1,0 +1,17 @@
+Modularização
+-Ficheiro ED.py : Tera a estrutura de dados e alguns metodos principais
+-Ficheiro Funcoes.py: Terá todas as funções auxiliares para boa execução da aplicação
+como manipulações de string, listas, ficheiros, validacoes, executar e outras.
+-Ficheiro Principal.py: Responsavel pela execução da aplicação
+-Ficheiro Gramatica.txt: Terá a gramatica com notação BNF
+
+Estrutura de Dados
+
+Representar a notação BNF em Arvores, e as arvores podem ser representada por grafos
+ou por Listas (Listas de Listas ).
+
+<soma> -> <id> = <n> + <n> 
+          <id> -> A | B 
+          <n1> -> 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+
+Programação Orientado ao Objecto
